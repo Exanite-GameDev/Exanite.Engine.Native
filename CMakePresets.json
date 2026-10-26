@@ -38,7 +38,7 @@
         "strategy": "external"
       },
       "toolset": {
-        "value": "v15,host=x64",
+        "value": "v145,host=x64",
         "strategy": "external"
       },
       "cacheVariables": {
