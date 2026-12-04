@@ -1,35 +1,30 @@
 {
-  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "config:recommended"
+  $schema: 'https://docs.renovatebot.com/renovate-schema.json',
+  extends: [
+    'config:recommended',
   ],
-
-  "labels": [
-    "Renovate"
+  labels: [
+    'Renovate',
   ],
-
-  "dependencyDashboard": true,
-  "timezone": "America/New_York",
-
-  "automerge": false,
-  "rebaseWhen": "conflicted",
-
-  "minimumReleaseAge": "7 days",
-  "rangeStrategy": "bump",
-
-  "patch": {
-    "enabled": true
+  dependencyDashboard: {
+    enabled: true,
   },
-
-  "ignorePaths": [
-    "archive/**",
-    "**/global.json"
+  timezone: 'America/New_York',
+  automerge: false,
+  rebaseWhen: 'conflicted',
+  minimumReleaseAge: '7 days',
+  rangeStrategy: 'bump',
+  patch: {
+    enabled: true,
+  },
+  ignorePaths: [
+    'archive/**',
+    '**/global.json',
   ],
-
-  "nuget": {
-    "ignorePaths": [
-      "archive/**",
-      "**/global.json"
+  nuget: {
+    ignorePaths: [
+      'archive/**',
+      '**/global.json',
     ],
-  }
+  },
 }
